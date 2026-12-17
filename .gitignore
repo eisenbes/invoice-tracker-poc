@@ -1,0 +1,11 @@
+node_modules/
+dist/
+# Never commit real data. Only generated synthetic samples belong in this repo.
+*.db
+*.sqlite
+*.xlsx
+*.xls
+*.csv
+*.pdf
+*.docx
+!src/synthetic/**
